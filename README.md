@@ -67,16 +67,12 @@ Our open-source initiative: free, genuinely useful software that you own and con
 ## 📊 GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=quolytech-git&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=3b82f6&text_color=c9d1d9" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=quolytech-git&layout=compact&hide_border=true&bg_color=0d1117&title_color=3b82f6&text_color=c9d1d9" alt="Top languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=quolytech-git&theme=github_dark" alt="Contribution overview" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=quolytech-git&hide_border=true&background=0D1117&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=quolytech-git&bg_color=0d1117&color=c9d1d9&line=3b82f6&point=ffffff&area=true&area_color=1e3a8a&hide_border=true" alt="Activity graph" width="100%" />
+  <img height="180" src="https://streak-stats.demolab.com?user=quolytech-git&hide_border=true&background=0D1117&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=quolytech-git&theme=github_dark" alt="Top languages" />
 </p>
 
 ---
