@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:3b82f6&height=200&section=header&text=QuolyTech®&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20studio%20%C2%B7%20Tirana%2C%20Albania&descAlignY=58&descSize=18" alt="QuolyTech" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:3b82f6&height=200&section=header&text=QuolyTech®&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Build%20the%20product.%20We%27ll%20keep%20it%20running.&descAlignY=58&descSize=18" alt="QuolyTech" />
 </p>
 
 <p align="center">
   <a href="https://quolytech.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&lines=SaaS+products%2C+from+idea+to+launch;MVPs+for+startups+in+about+4+weeks;Systems+that+keep+running;Unrented+%E2%80%94+coming+soon" alt="What we do" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=620&lines=%3E+INITIALIZING_CORE...;SaaS+platforms+and+startup+MVPs;Systems+management+and+websites;Hypocrates+is+live;Next+drop%3A+end+of+December" alt="What we do" />
   </a>
 </p>
 
@@ -18,7 +18,11 @@
 
 ### About
 
-We're a small software studio in Tirana, Albania. Since 2023 we've shipped 100+ projects for 50+ clients — mostly SaaS products and MVPs for startups, plus the systems that keep them running afterwards.
+Technology and design agency based in Tiranë, Albania. We build SaaS platforms and startup MVPs — and then we keep them running.
+
+**100+ projects delivered · 50+ clients worldwide · 4.9/5 client rating**
+
+We don't overpromise or hide behind jargon. No fluff, just results.
 
 ### What we do
 
@@ -30,6 +34,23 @@ We're a small software studio in Tirana, Albania. Since 2023 we've shipped 100+ 
 | **Websites** | Business sites and landing pages | 1–2 weeks |
 
 Got something in mind? [Tell us about it on quolytech.com →](https://quolytech.com)
+
+<br />
+
+### Products
+
+<p align="center">
+  <a href="https://quolytech.com"><img src="./assets/products.svg" alt="QuolyTech products: Hypocrates (live), Luno, Fridger and Ves (early access)" width="100%" /></a>
+</p>
+
+| Product | What it is | Status |
+|---|---|---|
+| **[Hypocrates](https://hypocrates-web.vercel.app)** | Hospital management — EHR, clinical scheduling, bed allocation | 🟢 Live · [open the app →](https://hypocrates-web.vercel.app) |
+| **Luno** | Travel app for iOS and Android | Early access · dropping end of December |
+| **Fridger** | Smart pantry and kitchen app | Early access · dropping end of December |
+| **Ves** | Job-finding platform for web and mobile | Early access · dropping end of December |
+
+Want to try them first? [Get notified at launch on quolytech.com →](https://quolytech.com)
 
 <br />
 
@@ -71,6 +92,8 @@ Unrented is our open-source side. Small, genuinely useful tools that are free, w
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/quolytech-git/quolytech-git/output/github-snake-dark.svg" />
   </picture>
 </p>
+
+<p align="center"><b>CREATE. HELP. GROW.</b></p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=quolytech-git&label=visitors&color=1e3a8a&style=flat-square" alt="Visitors" />
