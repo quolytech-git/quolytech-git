@@ -12,6 +12,8 @@
   <a href="https://quolytech.com"><img src="https://img.shields.io/badge/quolytech.com-0d1117?style=for-the-badge&logo=googlechrome&logoColor=3b82f6" alt="Website" /></a>
   <a href="mailto:quolytech@gmail.com"><img src="https://img.shields.io/badge/quolytech@gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=3b82f6" alt="Email" /></a>
   <a href="https://www.crunchbase.com/organization/quolytech"><img src="https://img.shields.io/badge/Crunchbase-0d1117?style=for-the-badge&logo=crunchbase&logoColor=3b82f6" alt="Crunchbase" /></a>
+  <a href="https://www.linkedin.com/in/quoly-tech-020a12397/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzNiODJmNiI+PHBhdGggZD0iTTMgOWg0djEySDN6TTUgM2EyLjMgMi4zIDAgMSAxIDAgNC42QTIuMyAyLjMgMCAwIDEgNSAzek0xMCA5aDMuOHYxLjdjLjYtMSAxLjktMiAzLjgtMiAzIDAgMy40IDIgMy40IDQuOFYyMWgtNHYtNi40YzAtMS40LS4yLTIuNS0xLjYtMi41cy0xLjQgMS4yLTEuNCAyLjZWMjFoLTR6Ii8+PC9zdmc+&logoColor=3b82f6" alt="LinkedIn" /></a>
+  <a href="https://clutch.co/profile/quolytech"><img src="https://img.shields.io/badge/Clutch-0d1117?style=for-the-badge&logo=clutch&logoColor=3b82f6" alt="Clutch" /></a>
 </p>
 
 ### About
