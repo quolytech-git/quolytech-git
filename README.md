@@ -29,10 +29,10 @@ Technology and design agency in Tiranë, Albania. We build SaaS platforms and st
 ### Products
 
 <p align="center">
-  <a href="https://hypocrates-web.vercel.app"><img src="./assets/products.svg" alt="QuolyTech products: Hypocrates (live), Luno, Fridger and Ves (early access)" width="100%" /></a>
+  <a href="https://hypocrates-web.vercel.app"><img src="./assets/products.svg" alt="QuolyTech products: Hypocrates (live), Luno, Fridgr and Vex (early access)" width="100%" /></a>
 </p>
 
-<p align="center"><a href="https://hypocrates-web.vercel.app"><b>Open Hypocrates →</b></a> &nbsp;·&nbsp; <a href="https://quolytech.com">Get notified when Luno, Fridger and Ves launch →</a></p>
+<p align="center"><a href="https://hypocrates-web.vercel.app"><b>Open Hypocrates →</b></a> &nbsp;·&nbsp; <a href="https://quolytech.com">Get notified when Luno, Fridgr and Vex launch →</a></p>
 
 ### Unrented
 
